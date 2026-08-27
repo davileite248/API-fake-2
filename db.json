@@ -1,0 +1,23 @@
+{
+    "name": "System of a Down",
+    "describe": "Hypnotize (2006)",
+    "style": "Rock",
+    "price": "R$139,99",
+    "image": "<img src='img/system.jpg' width='100px'>",
+    "button": "<button>Comprar</button>",
+
+    "name2": "AFI",
+    "describe2": "Live in EUA",
+    "style2": "Rock",
+    "price2": "R$119.90",
+    "image2": "<img src='img/afi.jpg' width='100px'>",
+    "button2": "<button class='botao'>Comprar</button>",
+
+    "name3": "Foo Fighters",
+    "describe3": "Live in EUA",
+    "style3": "Rock",
+    "price3": "R$199.90",
+    "image3": "<img src='img/foo fighters.jpg' width='100px'>",
+    "button3": "<button class='botao'>Comprar</button>"
+
+}
